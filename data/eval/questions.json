@@ -1,0 +1,26 @@
+[
+  {
+    "id": "price",
+    "question": "What is the monthly price of Aurora Search on the Growth plan?",
+    "expect_sources": ["products.md"],
+    "expect_text": ["$49 per month"]
+  },
+  {
+    "id": "retention",
+    "question": "How long does Northwind retain customer event data?",
+    "expect_sources": ["security-policy.md"],
+    "expect_text": ["18 months"]
+  },
+  {
+    "id": "compare",
+    "question": "Compare Growth and Enterprise support response times",
+    "expect_sources": ["onboarding.md"],
+    "expect_text": ["8 business hours", "1 hour"]
+  },
+  {
+    "id": "multihop",
+    "question": "Which team owns the component that failed in the March 2024 outage?",
+    "expect_sources": ["incident-2024.md", "architecture.md"],
+    "expect_text": ["The Search team owns the Query Gateway."]
+  }
+]

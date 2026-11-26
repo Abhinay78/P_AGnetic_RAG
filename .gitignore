@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+storage/
+.env
+.streamlit/secrets.toml
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.DS_Store
